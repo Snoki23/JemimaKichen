@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Restaurant Jemima's Kichen</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://www.google.com/maps/place/Jemima's+Kitchen/@6.1697877,1.2295273,17z" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="logo">Jemima's Kichen</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="contact-section">
+    <div class="container">
+      <h2>Nous contacter</h2>
+      <p class="info-text">Une question ? Une réservation ? Remplissez le formulaire ou appelez-nous directement.</p>
+      <div class="contact-grid">
+        <form action="traitement.php" method="post" class="contact-form">
+          <input type="text" name="nom" placeholder="Votre nom" required />
+          <input type="email" name="email" placeholder="Votre email" required />
+          <textarea name="message" rows="5" placeholder="Votre message..." required></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+        <div class="contact-info">
+          <h3>Jemima's Kichen Restaurant</h3>
+          <p>📍 Lomé, Togo</p>
+          <p>📞 +228 90 39 42 56</p>
+          <p>📧 jemimakichenrestaurant@gmail.com</p>
+          <p>🕒 Ouvert :Lun-Sam 10:00-22:00</p>
+          <iframe src="https://www.google.com/maps?q=Jemima's+Kitchen,+Lomé,+Togo&output=embed" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer><div class="container"><p>&copy; 2025 Jemima's Kichen Restaurant. Tous droits réservés.</p></div></footer>
+</body>
+</html>
